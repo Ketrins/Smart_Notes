@@ -1,29 +1,22 @@
-SmartNotes:
-SmartNotes is an intelligent note-taking application developed using PyQt5 and Python. This application provides a user-friendly interface for creating, managing, and organizing notes efficiently.
+# Smart Notes
 
-Features:
-1. Create and Edit Notes: Easily create new notes and edit existing ones with a rich text editor.
-2. Tagging System: Organize your notes by attaching tags, making categorization simple and effective.
-3. Search Functionality: Quickly find specific notes using the search feature, based on tags or content.
-4. Data Persistence: All notes are stored in a JSON file, ensuring your data is saved and accessible across sessions.
-5. Intuitive GUI: The application's graphical user interface is designed for ease of use and a seamless note-taking experience.
+A desktop note-taking app made with Python and PyQt5 while studying at Logika school.
 
+## Features
+- Create, edit, save and delete notes
+- Add tags to notes and remove them
+- Search notes by tag
+- Notes are saved in a JSON file (`notes_data.json`), so they stay after you close the app
 
-Usage
-Clone the repository:
+## How to run
+```
 git clone https://github.com/Ketrins/Smart_Notes.git
-cd SmartNotes
-
-Install the required dependencies:
+cd Smart_Notes
 pip install -r requirements.txt
+```
+Before the first run, create a file `notes_data.json` next to `main.py` with this text: `{}`
 
-Run the application:
+Then start the app:
+```
 python main.py
-
-Start creating and managing your smart notes!
-
-Contributing:
-If you have suggestions or improvements, feel free to open an issue or submit a pull request. Your contributions are highly welcomed.
-
-License:
-This project is licensed under the MIT License, making it open and accessible for collaboration.
+```
